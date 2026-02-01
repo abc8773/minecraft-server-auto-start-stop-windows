@@ -32,3 +32,4 @@ This tool listens for Minecraft client connections and starts/stops your server 
 
 ## Troubleshooting
 - If RCON fails, verify that enable-rcon=true in server.properties and the password matches your config.
+- rcon password is a must in order to use 
